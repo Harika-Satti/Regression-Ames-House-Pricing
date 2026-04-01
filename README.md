@@ -79,13 +79,13 @@ project/
 
 ### 🏠 Home Page
 
-👉 ![Home](home.png)<img width="1920" height="1080" alt="home" src="https://github.com/user-attachments/assets/eab00d20-36aa-4ac8-ac36-82fb0d7c55c9" />
+👉 ![Home](home.png)<img 
 
 ### 📊 Prediction Result
-👉 ![Result](result.png)<img width="1920" height="952" alt="result" src="https://github.com/user-attachments/assets/850e9f4e-f9bf-4db0-88ca-d3a73d376a26" />
+👉 ![Result](result.png)
 
 ### 🌐 Live Deployment
-👉 ![Live](live.png)<img width="1919" height="1028" alt="live" src="https://github.com/user-attachments/assets/6db5b1ab-c4cc-44d6-a158-1356cf254511" />
+👉 ![Live](live.png)
 
 
 ## ⚙️ Installation & Setup:
